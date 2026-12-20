@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulasi Dilema | Ruang Pesantren</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">
+                RUANG<span>PESANTREN.</span>
+            </a>
+
+            <ul class="nav-menu">
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="nilai.html">Nilai Pesantren</a></li>
+                <li><a href="dilema.html" class="active">Studi Kasus</a></li>
+                <li><a href="sejarah.html">Sejarah</a></li>
+                <li><a href="keilmuan.html">Keilmuan</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="dilema-container">
+
+        <section class="dilema-hero">
+            <span class="section-label">MODUL PEMBELAJARAN 02</span>
+            <h1>Belajar Memahami Sebelum Menghakimi.</h1>
+            <p>
+                Hadapi berbagai situasi keseharian di lingkungan pesantren.
+                Pertimbangkan pilihanmu, pahami konsekuensinya, dan temukan
+                nilai adab di balik setiap keputusan.
+            </p>
+        </section>
+
+        <section class="scenario-card">
+
+            <div class="scenario-header">
+                <span class="scenario-number">STUDI KASUS 01</span>
+                <span class="scenario-category">Kehidupan Asrama</span>
+            </div>
+
+            <h2>Ketika Tanggung Jawab Bertemu Kepedulian</h2>
+
+            <p class="scenario-story">
+                Dalam kehidupan asrama, setiap santri memiliki tanggung jawab untuk menjaga kebersihan dan kenyamanan lingkungan bersama. Salah satunya diwujudkan melalui jadwal piket yang telah disepakati.
+
+                Suatu hari, seorang teman tidak menjalankan tugas piket sesuai jadwal. Kamu mengetahui bahwa ia sedang menghadapi persoalan pribadi, tetapi belum memahami secara pasti keadaan yang sedang dialaminya.
+
+                Di satu sisi, tanggung jawab bersama tetap harus dilaksanakan. Di sisi lain, kamu menyadari bahwa setiap orang memiliki kondisi dan persoalan yang mungkin tidak selalu terlihat oleh orang lain.
+
+                
+            </p>
+
+            <div class="scenario-question">
+                Apa yang akan kamu lakukan?
+            </div>
+
+            <div class="choice-list">
+
+                <button class="choice-btn" data-choice="A">
+                    A. Menegurnya di depan teman-teman agar tidak mengulangi kesalahan.
+                </button>
+
+                <button class="choice-btn" data-choice="B">
+                    B. Mengabaikannya karena masalah tersebut bukan tanggung jawabmu.
+                </button>
+
+                <button class="choice-btn" data-choice="C">
+                    C. Mengajaknya berbicara secara pribadi untuk memahami keadaannya.
+                </button>
+
+            </div>
+
+            <div id="feedback-panel" class="feedback-panel" hidden>
+                <span class="feedback-label">REFLEKSI PILIHANMU</span>
+                <h3 id="feedback-title"></h3>
+                <p id="feedback-text"></p>
+                <p id="feedback-value"></p>
+
+                <button id="reset-choice" class="reset-btn">
+                    Coba Pilihan Lain
+                </button>
+            </div>
+
+        </section>
+
+        <section class="dilema-note">
+            <h3>Ruang Refleksi</h3>
+            <p>
+                Dalam kehidupan bersama, tidak semua persoalan dapat
+                diselesaikan hanya dengan aturan. Terkadang, seseorang
+                perlu didengarkan sebelum dinasihati.
+            </p>
+        </section>
+
+    </main>
+
+    <script src="js/script.js"></script>
+
+<footer class="site-footer">
+
+    <div class="footer-content">
+
+        <div class="footer-brand">
+            <h3>Ruang Pesantren</h3>
+            <p>
+                Ruang belajar digital untuk mengenal nilai,
+                sejarah, dan tradisi keilmuan pesantren.
+            </p>
+        </div>
+
+        <div class="footer-navigation">
+            <h4>Eksplorasi</h4>
+            <a href="nilai.html">Peta Nilai</a>
+            <a href="dilema.html">Simulasi Dilema</a>
+            <a href="sejarah.html">Sejarah Pesantren</a>
+            <a href="keilmuan.html">Tradisi Keilmuan</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>
+            © 2026 Ruang Pesantren.
+            Media Pembelajaran Studi Kepesantrenan.
+        </p>
+    </div>
+
+</footer>
+
+</body>
+</html>

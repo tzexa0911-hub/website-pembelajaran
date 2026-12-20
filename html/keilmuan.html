@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kitab & Tradisi Keilmuan | Ruang Pesantren</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">
+                RUANG<span>PESANTREN.</span>
+            </a>
+
+            <ul class="nav-menu">
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="nilai.html">Nilai Pesantren</a></li>
+                <li><a href="dilema.html">Studi Kasus</a></li>
+                <li><a href="sejarah.html">Sejarah</a></li>
+                <li><a href="keilmuan.html" class="active">Keilmuan</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="knowledge-container">
+
+        <section class="knowledge-hero">
+            <span class="section-label">MODUL PEMBELAJARAN 04</span>
+
+            <h1>Menjaga Tradisi, Mengembangkan Ilmu.</h1>
+
+            <p>
+                Mengenal tradisi keilmuan pesantren melalui kitab,
+                metode pembelajaran, dan hubungan antara guru
+                dengan santri dalam proses menuntut ilmu.
+            </p>
+        </section>
+
+        <!-- METODE PEMBELAJARAN -->
+
+        <section class="method-section">
+
+            <h2>Tradisi Pembelajaran Pesantren</h2>
+
+            <p class="section-description">
+                Pilih salah satu metode untuk mengenali bagaimana
+                proses pembelajaran berlangsung dalam tradisi pesantren.
+            </p>
+
+            <div class="method-tabs">
+
+                <button class="method-btn active" data-method="sorogan">
+                    Sorogan
+                </button>
+
+                <button class="method-btn" data-method="bandongan">
+                    Bandongan
+                </button>
+
+                <button class="method-btn" data-method="halaqah">
+                    Halaqah
+                </button>
+
+            </div>
+
+            <article class="method-detail">
+
+                <span class="section-label">METODE PEMBELAJARAN</span>
+
+                <h3 id="method-title">Sorogan</h3>
+
+                <p id="method-description">
+                    Sorogan merupakan metode pembelajaran ketika
+                    santri membaca atau menyampaikan materi kitab
+                    secara langsung kepada kiai atau ustaz.
+                </p>
+
+                <div class="method-info">
+
+                    <div>
+                        <strong>Proses Pembelajaran</strong>
+                        <p id="method-process">
+                            Santri membaca teks kitab di hadapan guru,
+                            kemudian guru menyimak dan memberikan
+                            koreksi atau penjelasan.
+                        </p>
+                    </div>
+
+                    <div>
+                        <strong>Karakteristik</strong>
+                        <p id="method-character">
+                            Bersifat individual dan memungkinkan
+                            bimbingan secara langsung.
+                        </p>
+                    </div>
+
+                    <div>
+                        <strong>Nilai Pendidikan</strong>
+                        <p id="method-value">
+                            Ketelitian, kedisiplinan, dan kedekatan
+                            hubungan antara guru dengan santri.
+                        </p>
+                    </div>
+
+                </div>
+
+            </article>
+
+        </section>
+
+        <!-- KAMUS ISTILAH -->
+
+        <section class="glossary-section">
+
+            <h2>Kamus Istilah Pesantren</h2>
+
+            <p class="section-description">
+                Kenali sejumlah istilah yang sering ditemukan
+                dalam kehidupan dan tradisi keilmuan pesantren.
+            </p>
+
+            <div class="glossary-search">
+                <input
+                    type="text"
+                    id="glossary-search"
+                    placeholder="Cari istilah, misalnya: Santri..."
+                >
+            </div>
+
+            <div id="glossary-list" class="glossary-list">
+
+                <article class="glossary-item">
+                    <h3>Kiai</h3>
+                    <p>Tokoh atau pengasuh yang memiliki peran penting dalam pendidikan dan kehidupan pesantren.</p>
+                </article>
+
+                <article class="glossary-item">
+                    <h3>Santri</h3>
+                    <p>Peserta didik yang menempuh pendidikan dan mempelajari ilmu agama di pesantren.</p>
+                </article>
+
+                <article class="glossary-item">
+                    <h3>Kitab Kuning</h3>
+                    <p>Sebutan umum untuk literatur keislaman klasik yang menjadi bagian dari tradisi pembelajaran pesantren.</p>
+                </article>
+
+                <article class="glossary-item">
+                    <h3>Halaqah</h3>
+                    <p>Forum belajar yang berlangsung dalam bentuk kelompok atau lingkaran kajian.</p>
+                </article>
+
+                <article class="glossary-item">
+                    <h3>Sanad</h3>
+                    <p>Rangkaian transmisi atau periwayatan ilmu yang menghubungkan seseorang dengan sumber pengetahuan sebelumnya.</p>
+                </article>
+
+                <article class="glossary-item">
+                    <h3>Ta'lim</h3>
+                    <p>Proses pengajaran dan penyampaian ilmu pengetahuan.</p>
+                </article>
+
+            </div>
+
+            <p id="search-message" class="search-message"></p>
+
+        </section>
+
+        <!-- RUANG DISKUSI -->
+
+        <section class="discussion-section">
+
+            <span class="section-label">RUANG REFLEKSI</span>
+
+            <h2>Mari Berpikir Lebih Jauh</h2>
+
+            <p id="discussion-question">
+                Mengapa hubungan antara guru dan murid memiliki
+                kedudukan penting dalam tradisi keilmuan pesantren?
+            </p>
+
+            <textarea
+                id="discussion-answer"
+                placeholder="Tuliskan pemikiran atau refleksimu di sini..."
+                rows="5">
+            </textarea>
+
+            <button id="save-discussion" class="discussion-btn">
+                Simpan Refleksi
+            </button>
+
+            <p id="discussion-status"></p>
+
+        </section>
+
+    </main>
+
+    <script src="js/script.js"></script>
+
+<footer class="site-footer">
+
+    <div class="footer-content">
+
+        <div class="footer-brand">
+            <h3>Ruang Pesantren</h3>
+            <p>
+                Ruang belajar digital untuk mengenal nilai,
+                sejarah, dan tradisi keilmuan pesantren.
+            </p>
+        </div>
+
+        <div class="footer-navigation">
+            <h4>Eksplorasi</h4>
+            <a href="nilai.html">Peta Nilai</a>
+            <a href="dilema.html">Simulasi Dilema</a>
+            <a href="sejarah.html">Sejarah Pesantren</a>
+            <a href="keilmuan.html">Tradisi Keilmuan</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>
+            © 2026 Ruang Pesantren.
+            Media Pembelajaran Studi Kepesantrenan.
+        </p>
+    </div>
+
+</footer>
+
+</body>
+</html>
